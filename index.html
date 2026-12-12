@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rakib Hasan</title>
+<meta name="claude:search" content="A classic academic homepage for a biomedical and mechanical engineering researcher, laid out like a CV on the web. Visitors switch between Home, Education, Research Experience, Projects, Teaching, Media, Gallery and Contact pages and read plain lists of publications, presentations, grants and device projects. Minimal document style with a profile header and a navy blue accent. Also called a faculty homepage or academic portfolio.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1319);--ink:light-dark(#1a1d22,#e8ecf2);--mute:light-dark(#555c66,#a9b2bf);--red:light-dark(#1f3a68,#8fb3ef);--tint:light-dark(#eef2f8,#172031);--line:light-dark(#dce3ee,#2a3549)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.15;margin:0}
+h2{font-size:clamp(26px,3.4vw,34px);margin:0 0 16px;color:var(--red)}
+h3{font-size:21px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+a{color:var(--red)}
+.wrap{max-width:980px;margin:0 auto;padding-inline:max(4vw,16px)}
+ul.l{padding-left:1.2em;margin:0}ul.l li{margin-bottom:12px}
+ol.l{padding-left:1.4em;margin:0}ol.l li{margin-bottom:12px}
+.m{color:var(--mute)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:4px solid var(--red);padding-block:clamp(24px,4vw,40px)}
+header .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,32px);align-items:center}
+.ph{width:clamp(170px,24vw,240px);height:auto;aspect-ratio:1/1;border-radius:6px;object-fit:cover;object-position:center;display:block}
+header h1{font-size:clamp(34px,5vw,48px)}
+.title{margin:8px 0 12px;font-size:18px}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:16px}
+.aff{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.aff span{background:var(--tint);border:1px solid var(--line);border-radius:6px;padding:4px 10px;font-size:14px;font-weight:600}
+@media(max-width:560px){header .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header><div class="wrap">
+<img class="ph" src="photo.jpg" alt="Rakib Hasan" width="400" height="400">
+<div>
+<h1>Rakib Hasan</h1>
+<div class="title">PhD Candidate, Mechanical Engineering<br><span class="m">Medical Design Innovations (MDI) Lab, Department of Mechanical, Aerospace, and Industrial Engineering, UT San Antonio</span></div>
+<div class="links"><a href="mailto:rakib.hasan@utsa.edu">rakib.hasan@utsa.edu</a><a href="Rakib_Hasan_CV.pdf">Updated CV</a><a href="https://scholar.google.com/citations?user=yAvqb_YAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0001-6728-6638">ORCID</a><a href="http://www.linkedin.com/in/rakib-hasan--">LinkedIn</a><a href="https://www.researchgate.net/profile/Rakib-Hasan-30">ResearchGate</a></div>
+<div class="aff"><span>UT San Antonio</span><span>MDI Lab</span><span>Southwest Research Institute collaborator</span></div>
+</div>
+</div></header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px}
+nav button{flex:none;font:600 16px "Source Sans 3",sans-serif;color:var(--ink);background:none;border:0;border-bottom:3px solid transparent;padding:14px 12px;min-height:48px;cursor:pointer}
+nav button[aria-current=page]{color:var(--red);border-bottom-color:var(--red)}
+nav button:focus-visible{outline:2px solid var(--red);outline-offset:-2px}
+main{padding-block:clamp(28px,4vw,48px)}
+section[data-p]{display:none}section[data-p].on{display:block}
+</style>
+<nav><div class="wrap scroll" role="tablist" id="nav"></div></nav>
+
+<main class="wrap">
+
+<style>
+.news{list-style:none;padding:0;margin:0}
+.news li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--line)}
+.news b{color:var(--red);font-weight:600}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--red);background:var(--tint);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:6px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:12px;margin:18px 0 6px}
+.facts div{background:var(--tint);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.facts b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:24px;color:var(--red);line-height:1.15}
+.facts span{font-size:14.5px;color:var(--mute)}
+@media(max-width:520px){.news li{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+<section data-p="home">
+<h2>About me</h2>
+<p>I am a PhD candidate in Mechanical Engineering at UT San Antonio, working in the Medical Design Innovations Lab, advised by Dr. R. Lyle Hood. My research is in <strong>biofluid mechanics and medical devices</strong>. I combine experiments, validated computational fluid dynamics, and rheology to test devices the way they are used, with fluids that behave like real blood and body fluids.</p>
+<p>Before my PhD, I spent more than six years in manufacturing industry designing molds and dies, generating NC data for precision machining, and leading an R&amp;D team. I also apply machine learning to manufacturing. I expect to complete my PhD in spring 2027 and am open to academic, research, and industry opportunities.</p>
+<div class="facts">
+<div><b>$130K</b><span>funded CONNECT grant with SwRI; I conceived and wrote the proposal</span></div>
+<div><b>7</b><span>journal articles and book chapter; 78 citations, h-index 4</span></div>
+<div><b>PCT</b><span>published patent application, portable suction device</span></div>
+<div><b>1st place</b><span>senior design team I mentored, 2026 Tech Symposium</span></div>
+</div>
+<h3>Research interests</h3>
+<ul class="l">
+<li>Non-Newtonian biofluid mechanics and rheology</li>
+<li>Medical device testing and test standards</li>
+<li>Whole blood analogs for blood-contacting device testing</li>
+<li>CFD and <i>in silico</i> validation of medical devices (ASME V&amp;V 40, FDA guidance)</li>
+<li>Machine learning and digital twins</li>
+<li>Bioheat transfer modeling</li>
+</ul>
+<h3>News</h3>
+<ul class="news">
+<li><b>Dec 2026</b><span><span class="tag">Media</span>Texas Public Radio covered our SwRI and UT San Antonio work on simulated blood for medical device testing. <a href="https://www.tpr.org/news/2026-12-10/swri-and-ut-san-antonio-collaborate-to-develop-simulated-blood">Read the story</a></span></li>
+<li><b>Dec 2026</b><span><span class="tag">New publication</span>Paper on nonsingular fractional kernels in the Pennes bioheat equation accepted in the <i>ASME Journal of Heat and Mass Transfer</i> (co-corresponding author). <a href="https://doi.org/10.1002/jhmt.70023">DOI</a></span></li>
+<li><b>Dec 2026</b><span><span class="tag">Certification</span>Earned the Lean Six Sigma Green Belt.</span></li>
+<li><b>Dec 2026</b><span><span class="tag">Mentoring</span>The VitalVac pediatric suction team I mentored won First Place at the Klesse College Tech Symposium.</span></li>
+<li><b>Nov 2026</b><span><span class="tag">Media</span>Southwest Research Institute press release on our CONNECT blood simulant project. <a href="https://www.swri.org/newsroom/press-releases/swri-ut-san-antonio-develop-blood-simulants-medical-device-testing">Read the release</a></span></li>
+<li><b>Oct 2026</b><span><span class="tag">Talk</span>Podium talk at the BMES 2026 Annual Meeting, Orlando: "The Overdesign Paradox: Rheological Mismatch in ISO 10079-4 Portable Suction Device Testing."</span></li>
+<li><b>Oct 2026</b><span><span class="tag">Funding</span>CONNECT grant with SwRI begins: a coupled <i>in silico</i> and experimental platform for blood analog testing.</span></li>
+<li><b>Jul 2026</b><span><span class="tag">Media</span>UT San Antonio Today featured our combat medic suction device work. <a href="https://news.utsa.edu/2026/07/ut-san-antonio-researchers-think-big-to-make-a-smaller-better-device-that-saves-lives/">Read the story</a></span></li>
+<li><b>2026</b><span><span class="tag">Award</span>Innovation and Impact (I²) Award, UT San Antonio University Excellence Awards (team award), and Best Podium Presentation Award, MAIE Student Research Seminar.</span></li>
+<li><b>2026</b><span><span class="tag">New publication</span>Machine learning for density and shrinkage in binder jetting additive manufacturing, <i>The International Journal of Advanced Manufacturing Technology</i>. <a href="https://doi.org/10.1007/s00170-026-18483-x">DOI</a></span></li>
+<li><b>2025</b><span><span class="tag">New publication</span>BRISK portable suction device in <i>Annals of Biomedical Engineering</i> and military airway suction study in <i>BMC Emergency Medicine</i>.</span></li>
+<li><b>2025</b><span><span class="tag">Patent</span>International patent application PCT/US2025/032808 (Portable Suction Device) published.</span></li>
+<li><b>2025</b><span><span class="tag">Award</span>First Place, CAMLS Poster Competition.</span></li>
+</ul>
+</section>
+
+<section data-p="education">
+<h2>Education</h2>
+<h3>Degrees</h3>
+<ul class="l">
+<li><strong>Ph.D., Mechanical Engineering</strong>, The University of Texas at San Antonio, expected spring 2027<br><span class="m">Advisor: Dr. R. Lyle Hood. Dissertation: Clinically Representative Test Fluids and Computational Modeling for Medical Device Evaluation: Suction Device Characterization, CFD Validation, and Whole-Blood Simulant Development.</span></li>
+<li><strong>M.S., Advanced Manufacturing and Enterprise Engineering</strong>, The University of Texas at San Antonio, 2025</li>
+<li><strong>Post Graduate Diploma, Supply Chain Management</strong>, International Supply Chain Education Alliance (ISCEA), 2020</li>
+<li><strong>B.Sc., Mechanical Engineering</strong>, Khulna University of Engineering &amp; Technology (KUET), Bangladesh, 2013</li>
+</ul>
+<h3>Certifications</h3>
+<ul class="l"><li>Lean Six Sigma Green Belt</li><li>Responsible Conduct of Research (2024); research security and conflict-of-interest training (2025), UT San Antonio</li></ul>
+<h3>Industry experience</h3>
+<ul class="l">
+<li><strong>Senior CAD Engineer</strong>, BJIT Group, Dhaka, 2021. 3D plant modeling with AVEVA E3D, Navisworks, and AutoCAD.</li>
+<li><strong>Senior Designer</strong>, Hamilton Mold &amp; Engineering, Dhaka, 2019 to 2020. Molds and dies for diverse product lines; CAM (NC) data for production.</li>
+<li><strong>Senior Executive, Product Design</strong>, Navana Furniture, Dhaka, 2019. Product design and new product development.</li>
+<li><strong>CAM Engineer</strong>, YKK Bangladesh, Dhaka, 2015 to 2018. Molds and dies, NC data for precision manufacturing; led the R&amp;D team.</li>
+</ul>
+</section>
+
+<style>
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.jump button{font:600 15px "Source Sans 3",sans-serif;background:var(--tint);color:var(--red);border:1px solid var(--line);border-radius:6px;padding:8px 12px;min-height:40px;cursor:pointer}
+.jump button:focus-visible{outline:2px solid var(--red)}
+.pub .t{font-weight:600}
+</style>
+<section data-p="research">
+<h2>Research experience</h2>
+<h3>Selected research areas</h3>
+<ul class="l">
+<li><strong>Medical device testing under realistic loads.</strong> Designed and built a liquid flow-loop platform with National Instruments data acquisition that measures flow, vacuum, and power use over time. Under liquid load, a leading commercial suction device ran for about 2.5 hours, compared with nearly 5 hours in standard air-flow testing.</li>
+<li><strong>Validated CFD.</strong> Developed a three-dimensional CFD model of suction devices validated against experiments (pressure errors below 15%), showing that the Hagen-Poiseuille equation overpredicts suction flow by more than 1,300% under transient vacuum. CFD validation of the FDA benchmark nozzle against multilaboratory PIV data, extended to clinical fluids.</li>
+<li><strong>Suction test standards.</strong> Rheological characterization showing that the ISO 10079-4 test fluid is one to two orders of magnitude more viscous than the clinical fluids it represents, needing 68 to 94 kPa in the standard tubing compared with 2 to 8 kPa for clinical fluids.</li>
+<li><strong>Whole blood analogs.</strong> Formulated and characterized 20 polymer-based fluids and identified three shear-thinning candidates, now funded through the UT San Antonio CONNECT project with Southwest Research Institute.</li>
+<li><strong>Machine learning for manufacturing.</strong> Machine learning and SHAP analysis to predict density and shrinkage in binder jetting additive manufacturing.</li>
+<li><strong>Bioheat transfer.</strong> Nonsingular fractional kernels in the single-relaxation Pennes bioheat equation.</li>
+</ul>
+<h3 id="r-pubs">Journal publications and book chapter</h3>
+<div class="jump"><button data-j="r-prep">Under review and in preparation</button><button data-j="r-pres">Presentations</button><button data-j="r-pat">Patents</button><button data-j="r-fund">Grants</button></div>
+<ol class="l pub">
+<li>Robin, M. A. K., Rahman, M. M.*, <strong>Hasan, R.</strong>* <span class="t">Nonsingular fractional kernels in the single-relaxation Pennes bioheat equation: High-frequency diffusion and the absence of finite-speed propagation.</span> <i>ASME Journal of Heat and Mass Transfer</i>, in press, 2026. <a href="https://doi.org/10.1002/jhmt.70023">DOI</a> <span class="m">(*co-corresponding authors)</span></li>
+<li>Obeidat, S., <strong>Hasan, R.</strong>, Anik, R. R., Faruqui, S. H. A. <span class="t">Developing machine learning algorithm for investigating features affecting relative density and shrinkage of printed parts in binder jetting additive manufacturing of Microjet TP-80 ceramic composite powder.</span> <i>The International Journal of Advanced Manufacturing Technology</i> 145, 2861–2875, 2026. <a href="https://doi.org/10.1007/s00170-026-18483-x">DOI</a></li>
+<li>Mohiuddin, M., Rahman, M. M., Uddin, M. N., <strong>Hasan, R.</strong>, Rahman, I. <span class="t">Biodegradable graphene nanocomposites as functional biomaterials: a review.</span> <i>RSC Advances</i> 15(53), 45387–45416, 2025. <a href="https://doi.org/10.1039/d5ra06280b">DOI</a></li>
+<li><strong>Hasan, R.</strong>, Nayeem, M. K., Santhiya, P., Das, A. <span class="t">Early diagnosis of medical images in healthcare management by artificial intelligence.</span> In <i>Decision Making Under Uncertainty Via Optimization, Modelling, and Analysis</i>, pp. 427–440, Springer Nature, 2025. <a href="https://doi.org/10.1007/978-981-96-0085-4_22">DOI</a></li>
+<li>Peri, S. R., Londono, M. J., <strong>Hasan, R.</strong>, Evans, C. J., De Lorenzo, R. A., Hood, R. L. <span class="t">Field-ready suction solutions for emergencies: The Battlefield Ready Innovative Suction Kit (BRISK).</span> <i>Annals of Biomedical Engineering</i> 53, 1409–1422, 2025. <a href="https://doi.org/10.1007/s10439-025-03700-7">DOI</a></li>
+<li>Londono, M. J., Peri, S. R., <strong>Hasan, R.</strong>, Evans, C. J., Restrepo, D., De Lorenzo, R. A., Hood, R. L. <span class="t">Enhancing military airway suction devices with a focus on performance and portability.</span> <i>BMC Emergency Medicine</i> 25, 128, 2025. <a href="https://doi.org/10.1186/s12873-025-01262-4">DOI</a></li>
+<li>Harrison, P., <strong>Hasan, R.</strong>, Park, K. <span class="t">State-of-the-art of breast cancer diagnosis in medical images via convolutional neural networks (CNNs).</span> <i>Journal of Healthcare Informatics Research</i>, 2023. <a href="https://doi.org/10.1007/s41666-023-00144-3">DOI</a></li>
+</ol>
+<h3 id="r-prep">Under review and in preparation</h3>
+<ul class="l pub">
+<li><strong>Hasan, R.</strong>, Mitra, P., Job, J., Evans, C. J., Basu, D., Finol, E., De Lorenzo, R. A., Hood, R. L. <span class="t">CFD framework for predicting suction device performance under realistic vacuum dynamics.</span> <i>BME Frontiers</i>, under review.</li>
+<li><strong>Hasan, R.</strong>, Mitra, P., Finol, E., Basu, D., De Lorenzo, R. A., Whittington, A., Hood, R. L. <span class="t">Rheology and flow modelling reveal high hydraulic resistance of the ISO 10079-4 suction test fluid.</span> In preparation.</li>
+<li><strong>Hasan, R.</strong>†, Job, J.†, Evans, C. J., De Lorenzo, R. A., Hood, R. L. <span class="t">Beyond air flowrate: A multifactorial analysis of medical suction performance.</span> In preparation. <span class="m">(†co-first authors)</span></li>
+<li><strong>Hasan, R.</strong>, Evans, C. J., Job, J., De Lorenzo, R. A., Hood, R. L. <span class="t">Medical suction devices across clinical domains: engineering principles, performance evaluation, computational modeling, and the gap between standards and clinical practice.</span> In preparation, target <i>Progress in Biomedical Engineering</i>.</li>
+</ul>
+<h3 id="r-pres">Selected conference presentations</h3>
+<ul class="l">
+<li><strong>Hasan, R.</strong>, et al. The overdesign paradox: rheological mismatch in ISO 10079-4 portable suction device testing. BMES Annual Meeting, Orlando, 2026. Podium.</li>
+<li><strong>Hasan, R.</strong>, et al. Comprehensive rheological comparison of biological fluids and simulant mixtures for biomedical flow modeling. World Congress of Biomechanics, 2026. Poster.</li>
+<li><strong>Hasan, R.</strong>, et al. Improving prehospital trauma suction through numerical analysis of flow in flexible tubes with varying geometries. 3rd Annual UT System Trauma Research Symposium (TRC4), Austin, 2026. Poster and <a href="https://lnkd.in/p/gqj9wZKd">video spotlight</a>.</li>
+<li><strong>Hasan, R.</strong>, et al. A computational and experimental investigation of key parameters influencing suction device performance. BMES Annual Meeting, San Diego, 2025.</li>
+<li><strong>Hasan, R.</strong>, et al. Influence of vacuum pressure dynamics on suction flow. ASME Summer Bioengineering Conference (SB3C), 2025.</li>
+<li><strong>Hasan, R.</strong>, et al. Development of the Battlefield-Ready Innovative Suction Kit (BRISK). Military Health System Research Symposium (MHSRS), 2025.</li>
+<li><strong>Hasan, R.</strong>, et al. Orientation-independent suction performance in the BRISK. CAMLS Annual Meeting, 2025. <strong>First Place.</strong></li>
+<li><strong>Hasan, R.</strong>, et al. A novel liquid flow-loop testing methodology for comprehensive evaluation of medical suction devices. BMES Annual Meeting, Baltimore, 2024. Podium.</li>
+<li><strong>Hasan, R.</strong>, Heck, L., Govindaraju, M. A predictive learning model based on coursework following Bloom's taxonomy in engineering education. ASEE Gulf-Southwest Conference, 2024.</li>
+<li class="m">19 presentations in total; the full list is in my <a href="Rakib_Hasan_CV.pdf">CV</a>.</li>
+</ul>
+<h3 id="r-pat">Patents</h3>
+<ul class="l"><li>De Lorenzo, R. A., Hood, R. L., Fallon, Z. S., Restrepo, D., Peri, S. R., Medina, A., <strong>Hasan, R.</strong>, Londono, M. J. <span class="t" style="font-weight:600">Portable Suction Device.</span> International Patent Application PCT/US2025/032808 (published), filed June 7, 2025; U.S. Provisional Patent Application 63/657,646, filed June 7, 2024.</li></ul>
+<h3 id="r-fund">Grants and funding</h3>
+<ul class="l">
+<li><strong>Coupled In Silico–Experimental Platform for Predictive Blood Analog Testing in Trauma Devices.</strong> UT San Antonio CONNECT, with Southwest Research Institute (selected 2 of 24), $130,000, 10/2026 to 9/2027. Student lead, functioning as principal investigator: conceived the project and wrote the scientific proposal. Principal investigators: Dr. R. Lyle Hood and Dr. Debashis Basu. <span class="m">Funded.</span></li>
+<li><strong>Development, Assessment, and Modeling of Biomimetic Solutions for Predicting Medical Suction Device Performance.</strong> ZOLL Foundation, $100,000, 2025. Principal investigator. <span class="m">Submitted.</span></li>
+<li><strong>Validation for Design Transfer of the Battlefield Ready Innovative Suction Kit (BRISK).</strong> UT System Trauma Research and Combat Casualty Care Collaborative (TRC4), $361,383, 2024. Led the writing and submission, with Dr. R. Lyle Hood. <span class="m">Submitted.</span></li>
+<li><strong>AFWERX SBIR</strong>, with EmergenceMed LLC. Technical work.</li>
+</ul>
+</section>
+
+<section data-p="projects">
+<h2>Projects</h2>
+<ul class="l">
+<li><strong>SCRAMM multi-line portable suction device.</strong> Built the first breadboard model, the GUI, sensor calibration and Arduino firmware for the device's mechatronics. Contributed to the published PCT patent application.</li>
+<li><strong>BRISK portable suction device.</strong> Performance testing of the orientation-independent Battlefield Ready Innovative Suction Kit, and simulation of the FDA nozzle with the BRISK canister to study permeability and porosity for optimizing airflow rate.</li>
+<li><strong>Liquid flow-loop test platform.</strong> Designed and built a controlled flow loop with National Instruments data acquisition for flow analysis and power consumption monitoring of suction devices.</li>
+<li><strong>CONNECT blood simulant platform.</strong> Formulation matrix expansion, rheological characterization on an Anton Paar MCR 302 rheometer, and shelf-stability and preparation protocols, coupled with computational modeling.</li>
+<li><strong>FDA benchmark nozzle CFD.</strong> COMSOL model validated against multilaboratory PIV data, now being extended to blood, saliva, sputum and gastric fluid, alone, as mixtures and with particles that mimic vomitus.</li>
+<li><strong>VitalVac pediatric suction system.</strong> Mentored a senior design team building a canister that controls delivered pressure regardless of set pressure, with attention to human factors. Sponsored by EmergenceMed LLC. First Place, 2026 Klesse College Tech Symposium.</li>
+<li><strong>Multi-modal soft tissue characterization (NSF-funded), UMass Dartmouth, 2022.</strong> Built a MATLAB and National Instruments data acquisition setup and explored CNN architectures for biomedical image classification with Dr. Kihan Park.</li>
+</ul>
+</section>
+
+<section data-p="teaching">
+<h2>Teaching and mentoring</h2>
+<h3>Teaching (Graduate Teaching Assistant, UT San Antonio, 2023 to 2025)</h3>
+<ul class="l">
+<li><strong>Engineering Practice and Graphics.</strong> Taught SolidWorks design and engineering drafting across four sections of about 120 students. My analysis of this course, published at the 2024 ASEE Gulf-Southwest Conference, predicted success on the open-ended final project with 87% accuracy.</li>
+<li><strong>Numerical Methods.</strong> Led the MATLAB lab sessions on numerical solvers for root finding, linear systems, and differential equations.</li>
+<li><strong>Dynamics and Controls Lab.</strong> Hands-on instruction in servo control systems using MATLAB.</li>
+</ul>
+<h3>Mentoring</h3>
+<ul class="l">
+<li>1 master's student, 7 undergraduate researchers (including summer researchers from Alamo Colleges), and 4 senior design teams.</li>
+<li>Senior design teams: VitalVac pediatric suction system (First Place, 2026), Airway Solutions portable high-performance pump, Open Source Pediatric Wheelchair, and Digital Extender.</li>
+<li>Team lead, Medical Device Innovation Germinator (MDIG), 2026: a 5-student team assessing a point-of-care coagulation device for commercialization.</li>
+<li>Coach and mentor, UT San Antonio Medical Device Make-a-Thon, 2024.</li>
+</ul>
+<h3>Service</h3>
+<ul class="l">
+<li>Reviewer, <i>Journal of Medical Devices</i> (ASME); <i>Annals of Biomedical Engineering</i>; World Congress of Biomechanics pitch competition</li>
+<li>Chair, Graduate Student Association, MDI Lab, 2025 to 2026</li>
+<li>Member, Biomedical Engineering Society (BMES) and American Society of Mechanical Engineers (ASME)</li>
+</ul>
+<h3>Awards</h3>
+<ul class="l">
+<li>Best Podium Presentation Award, Thermodynamics and Fluid Mechanics session, MAIE Student Research Seminar, UT San Antonio, 2026</li>
+<li>Innovation and Impact (I²) Award, UT San Antonio University Excellence Awards, 2026 (team award with Drs. De Lorenzo, Hood and Evans and Jacob Provencio)</li>
+<li>First Place, Klesse College Tech Symposium, 2026 (VitalVac team, as mentor)</li>
+<li>First Place, CAMLS Poster Competition, 2025</li>
+<li>Second Place, UTSA Graduate Student Research Seminar, 2023</li>
+<li>YKK MD Award, YKK Group, 2016</li>
+</ul>
+</section>
+
+<section data-p="media">
+<h2>Media</h2>
+<ul class="l">
+<li><strong>Texas Public Radio</strong>, December 10, 2026. SwRI and UT San Antonio collaborate to develop simulated blood. <a href="https://www.tpr.org/news/2026-12-10/swri-and-ut-san-antonio-collaborate-to-develop-simulated-blood">Story</a></li>
+<li><strong>Southwest Research Institute</strong>, November 30, 2026. SwRI, UT San Antonio develop blood simulants for medical device testing. <a href="https://www.swri.org/newsroom/press-releases/swri-ut-san-antonio-develop-blood-simulants-medical-device-testing">Press release</a></li>
+<li><strong>UT San Antonio Today</strong>, July 7, 2026. UT San Antonio researchers "think big" to make a smaller, better device that saves lives. <a href="https://news.utsa.edu/2026/07/ut-san-antonio-researchers-think-big-to-make-a-smaller-better-device-that-saves-lives/">Story</a></li>
+<li><strong>UT San Antonio Department of Emergency Medicine</strong>, April 28, 2026. UT San Antonio's University Excellence Award. <a href="https://lsom.uthscsa.edu/emergency-medicine/2026/04/28/ut-san-antonios-university-excellence-award/">Story</a></li>
+<li><strong>Trauma Research and Combat Casualty Care Collaborative (TRC4)</strong>, March 2026. Video interview and presenter spotlight, 3rd Annual UT System Trauma Research Symposium. <a href="https://lnkd.in/p/gqj9wZKd">Video</a></li>
+</ul>
+</section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:22px;margin:18px 0 0}
+.gal figure{margin:0}
+.gal video{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#000;border-radius:4px;display:block}
+.gal img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:4px;display:block;background:var(--tint)}
+.gal figcaption{font-size:15px;color:var(--mute);margin-top:8px;line-height:1.4}
+.gal h3{grid-column:1/-1;margin:14px 0 -8px;font-size:18px}
+</style>
+<section data-p="gallery">
+<h2>Gallery</h2>
+<div class="gal">
+<h3>Awards</h3>
+<figure><img src="gallery/i2award.jpg" alt="Rakib Hasan and teammates holding the Innovation and Impact Award trophy" loading="lazy"><figcaption>Innovation and Impact (I²) Award, UT San Antonio University Excellence Awards, 2026, with the Innovation in Emergency Airway Management Team</figcaption></figure>
+<figure><video src="gallery/i2award.mp4" poster="gallery/i2award_poster.jpg" controls preload="none" playsinline></video><figcaption>Award announcement and presentation, April 2026 (video)</figcaption></figure>
+<figure><video src="gallery/commencement.mp4" poster="gallery/commencement_poster.jpg" controls preload="none" playsinline></video><figcaption>M.S. commencement, Advanced Manufacturing and Enterprise Engineering, UT San Antonio, 2025 (video)</figcaption></figure>
+<figure><img src="gallery/gala.jpg" alt="Rakib Hasan with colleagues at an awards event" loading="lazy"><figcaption>With colleagues at the BioMed SA 2026 Innovation Award event</figcaption></figure>
+<h3>Conferences</h3>
+<figure><img src="gallery/bmes_poster.jpg" alt="Rakib Hasan with Dr. De Lorenzo and Dr. Hood at his BMES poster" loading="lazy"><figcaption>With Dr. Robert A. De Lorenzo and Dr. R. Lyle Hood at the BMES 2025 Annual Meeting</figcaption></figure>
+<figure><img src="gallery/bmes_present.jpg" alt="Rakib Hasan discussing his poster with a visitor" loading="lazy"><figcaption>Presenting suction device research at BMES 2025</figcaption></figure>
+<figure><img src="gallery/sbc_poster.jpg" alt="Rakib Hasan beside his SBC 2025 poster" loading="lazy"><figcaption>Presenting vacuum pressure dynamics in suction flow at the ASME Summer Biomechanics, Bioengineering and Biotransport Conference (SBC) 2025</figcaption></figure>
+<figure><img src="gallery/sbc_group.jpg" alt="Session group photo at ASME SBC 2025" loading="lazy"><figcaption>Session group photo, ASME SBC 2025</figcaption></figure>
+<figure><img src="gallery/bmes24_talk.jpg" alt="Rakib Hasan giving a podium talk to a seated audience" loading="lazy"><figcaption>Podium presentation on suction device test methodology, BMES 2024 Annual Meeting</figcaption></figure>
+<figure><img src="gallery/bmes24_scramm.jpg" alt="Rakib Hasan beside the SCRAMM end-user testing poster" loading="lazy"><figcaption>SCRAMM end-user testing poster (co-author), BMES 2024</figcaption></figure>
+<figure><img src="gallery/bmes24_group.jpg" alt="Rakib Hasan with colleagues at the BMES letters" loading="lazy"><figcaption>With colleagues at the BMES 2024 Annual Meeting</figcaption></figure>
+<figure><img src="gallery/talk.jpg" alt="Rakib Hasan at a podium beside his closing slide" loading="lazy"><figcaption>Conference presentation, October 2026</figcaption></figure>
+<h3>Media and lab</h3>
+<figure><img src="gallery/tpr.jpg" alt="Rakib Hasan holding a tube of blood simulant" loading="lazy"><figcaption>Blood simulant research, featured by <a href="https://www.tpr.org/news/2026-12-10/swri-and-ut-san-antonio-collaborate-to-develop-simulated-blood">Texas Public Radio</a>, December 2026. Photo: TPR</figcaption></figure>
+<figure><img src="gallery/team.jpg" alt="Rakib Hasan with colleagues at brunch" loading="lazy"><figcaption>With colleagues</figcaption></figure>
+<h3>Beyond the lab</h3>
+<figure><img src="gallery/river.jpg" alt="Rakib Hasan by a river with mountains behind" loading="lazy"><figcaption>New Mexico, during SBC 2025</figcaption></figure>
+<figure><img src="gallery/cricket.jpg" alt="Rakib Hasan holding a cricket championship trophy" loading="lazy"><figcaption>Cricket tournament champions, 2025</figcaption></figure>
+<figure><img src="gallery/music.jpg" alt="Rakib Hasan with friends playing guitars on a rooftop" loading="lazy"><figcaption>Music with friends</figcaption></figure>
+</div>
+</section>
+
+<section data-p="contact">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:rakib.hasan@utsa.edu">rakib.hasan@utsa.edu</a></p>
+<p><a href="https://mdi.lab.utsa.edu/people/">Medical Design Innovations Lab</a><br>Department of Mechanical, Aerospace, and Industrial Engineering<br>UT San Antonio<br>1 UTSA Circle, San Antonio, TX 78249</p>
+<p><a href="https://scholar.google.com/citations?user=yAvqb_YAAAAJ">Google Scholar</a> · <a href="https://orcid.org/0000-0001-6728-6638">ORCID</a> · <a href="http://www.linkedin.com/in/rakib-hasan--">LinkedIn</a> · <a href="https://www.researchgate.net/profile/Rakib-Hasan-30">ResearchGate</a></p>
+</section>
+
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding-block:24px;font-size:15px}
+</style>
+<footer><div class="wrap m">© 2026 Rakib Hasan · UT San Antonio</div></footer>
+
+<script>
+{
+const pages=[["home","Home"],["education","Education"],["research","Research Experience"],["projects","Projects"],["teaching","Teaching and Service"],["media","Media"],["gallery","Gallery"],["contact","Contact"]];
+const nav=document.getElementById('nav');
+nav.innerHTML=pages.map(([k,v])=>`<button role="tab" data-k="${k}">${v}</button>`).join('');
+const show=k=>{
+if(!pages.some(p=>p[0]===k))k='home';
+document.querySelectorAll('section[data-p]').forEach(s=>s.classList.toggle('on',s.dataset.p===k));
+nav.querySelectorAll('button').forEach(b=>b.dataset.k===k?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+};
+nav.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;location.hash=b.dataset.k;show(b.dataset.k);window.scrollTo({top:0})});
+document.querySelectorAll('.jump button').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.j).scrollIntoView({behavior:'smooth'})));
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+show(location.hash.slice(1));
+}
+</script>
+</body>
+</html>
